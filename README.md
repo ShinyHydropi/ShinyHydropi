@@ -30,7 +30,6 @@ Second-year **CS & Business** student at **Lehigh University**, passionate about
 
 ## A bit more
 
-- 🔭 Taking three CodePath courses this summer: tech interview prep, AI engineering, and cybersecurity
 - 🌱 Learning Pytorch for deep learning
 - 💼 Looking to get involved in undergraduate research or an ML internship for Summer 2027
 - ⚡ Fun fact: Me and my friends started the Pokémon Club at Lehigh
