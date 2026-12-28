@@ -6,7 +6,9 @@ Second-year **CS & Business** student at **Lehigh University**, passionate about
 
 ## Projects
 
-- **[Bread Brawl](https://github.com/ShinyHydropi/BreadBrawl)** — an RL tutorial with a simple bread-themed RPG environment for a deep Q-learning agent
+- **[BreadBrawl](https://github.com/ShinyHydropi/BreadBrawl)** — an RL tutorial with a simple bread-themed RPG environment for a deep Q-learning agent
+- **[Super Mario Maker 2 difficulty predictor](https://github.com/ShinyHydropi/SMM2-difficulty-predictor)** — a deep learning group project that uses level geometry to predict the clear rate of Mario Maker levels
+- **[Decklist analysis](https://github.com/ShinyHydropi/Decklist_analysis)** — a data science project that uses vector embeddings of Pokémon Trading Card Game decklists to predict their win rate
 - **[Combat Robotics Reinforcement Learning](https://github.com/ShinyHydropi/Combat-Robotics-Reinforcement-Learning)** — my high school capstone project agents and environment for training an agent to manuever a BattleBot
 
 ---
